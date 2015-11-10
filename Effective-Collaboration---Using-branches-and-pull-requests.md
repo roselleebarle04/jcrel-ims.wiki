@@ -24,18 +24,21 @@ git checkout -b erikka-branch-2 origin/master
 git commit -am 'Added another feature'
 ```
 
-### Merge your branch with another branch's changes
+### Merge your branch with the master branch (or other branches)
 
-Given another branch roselle-branch. Erikka wants to merge this new branch with her own branch erikka-branch-2
+When you want to merge your branch with the master branch, 
 ```
+# First fetch all the recent branch updates
 git fetch origin
-git merge origin/roselle-branch
 
-# We need to push the merged work in erikka-branch-2 to the roselle-branch on the server.
-git push -u origin erikka-branch-2:roselle-branch
+# Switch back to the master branch
+git checkout master
+
+# Merge your branch with the master
+git merge roselle-branch-name
 ```
-### References
 
-https://git-scm.com/docs/git-request-pull
-https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project
-http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/
+### References
+* https://git-scm.com/docs/git-request-pull
+* https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project
+* http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/
